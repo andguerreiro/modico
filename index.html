@@ -4,34 +4,104 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 
-  <title>Calculadora de Frete Módico Correios | Impresso Normal</title>
-  <meta name="description" content="Calcule online o valor atualizado do frete Impresso Normal com Registro Módico dos Correios para envio de livros, revistas e impressos até 2 kg.">
+  <title>Calculadora de Frete Módico Correios: Impresso Normal 2026</title>
+  <meta name="description" content="Calcule o frete Impresso Normal com Registro Módico dos Correios para livros e impressos até 2 kg. Tabela de preços atualizada, grátis e sem cadastro.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="author" content="André Guerreiro">
   <link rel="canonical" href="https://modico.pages.dev/">
-  <link rel="icon" href="logo.png" type="image/png">
+
+  <!-- Ícones -->
+  <link rel="icon" href="logo.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="logo.png">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Calculadora de Frete Módico Correios">
-  <meta property="og:description" content="Simule rapidamente o valor do envio de livros via Impresso Normal com Registro Módico dos Correios.">
-  <meta property="og:url" content="https://modico.pages.dev/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Calculadora de Frete Módico">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Calculadora de Frete Módico Correios: Impresso Normal">
+  <meta property="og:description" content="Simule o valor do envio de livros via Impresso Normal com Registro Módico dos Correios, com a tabela atualizada.">
+  <meta property="og:url" content="https://modico.pages.dev/">
   <meta property="og:image" content="https://modico.pages.dev/logo.png">
+  <meta property="og:image:alt" content="Logo da Calculadora de Frete Módico Correios">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Calculadora de Frete Módico Correios">
+  <meta name="twitter:description" content="Simule o valor do envio de livros via Impresso Normal com Registro Módico dos Correios.">
+  <meta name="twitter:image" content="https://modico.pages.dev/logo.png">
 
   <!-- Dados estruturados (Schema.org) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Calculadora de Frete Módico Correios",
-    "url": "https://modico.pages.dev/",
-    "description": "Calculadora online para simular o preço de envio de livros e impressos via Impresso Normal com Registro Módico dos Correios (limite de 2 kg).",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "BRL"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://modico.pages.dev/#website",
+        "url": "https://modico.pages.dev/",
+        "name": "Calculadora de Frete Módico Correios",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://modico.pages.dev/#app",
+        "name": "Calculadora de Frete Módico Correios",
+        "url": "https://modico.pages.dev/",
+        "description": "Calculadora online para simular o preço de envio de livros e impressos via Impresso Normal com Registro Módico dos Correios (limite de 2 kg).",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Qualquer (navegador web)",
+        "browserRequirements": "Requer JavaScript",
+        "inLanguage": "pt-BR",
+        "isAccessibleForFree": true,
+        "image": "https://modico.pages.dev/logo.png",
+        "isPartOf": { "@id": "https://modico.pages.dev/#website" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é o Registro Módico dos Correios?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É um serviço adicional de registro dos Correios, usado em envios de impressos como livros e revistas, que permite rastrear o objeto. Seu valor é somado ao preço do Impresso Normal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o peso máximo no Impresso Normal com Registro Módico?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O limite é de 2 kg (2.000 g), considerando o peso do livro mais o da embalagem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como é calculado o valor do frete?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soma-se o peso do livro ao da embalagem, localiza-se a faixa de peso na tabela do Impresso Normal e adiciona-se a taxa do Registro Módico (R$ 4,05)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que devo considerar como peso da embalagem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pese o envelope ou a caixa vazios, junto com fitas e protetores. A calculadora usa 20 g por padrão, mas você pode ajustar o valor."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -82,9 +152,7 @@
       }
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
 
     html {
       background-color: var(--bg-pagina);
@@ -126,9 +194,7 @@
       line-height: 1.3;
     }
 
-    .campo {
-      margin-bottom: 15px;
-    }
+    .campo { margin-bottom: 15px; }
 
     label {
       display: block;
@@ -201,6 +267,31 @@
       line-height: 1.4;
     }
 
+    /* Conteúdo informativo (texto indexável) */
+    .conteudo {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--borda-divisoria);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .conteudo h2 {
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+      color: var(--texto-titulo);
+    }
+
+    .conteudo h2:first-child { margin-top: 0; }
+
+    .conteudo h3 {
+      margin: 14px 0 4px;
+      font-size: 0.95rem;
+      color: var(--texto-titulo);
+    }
+
+    .conteudo p { margin: 0 0 10px; }
+
     .rodape {
       display: flex;
       align-items: center;
@@ -235,12 +326,12 @@
   </style>
 </head>
 <body>
-  <main>
-    <div class="cabecalho">
-      <img src="logo.png" alt="Logo Calculadora de Frete Módico" width="64" height="64">
-      <h1>Calculadora de Frete Módico Correios</h1>
-    </div>
+  <header class="cabecalho">
+    <img src="logo.png" alt="Logo da Calculadora de Frete Módico Correios" width="64" height="64">
+    <h1>Calculadora de Frete Módico Correios</h1>
+  </header>
 
+  <main>
     <form id="formCalculadora" novalidate>
       <div class="campo">
         <label for="pesoLivro">Peso do livro (g):</label>
@@ -262,6 +353,37 @@
     <p class="info-tabela">
       Impresso Normal + Registro Módico (limite de 2 kg) &bull; Tabela vigente desde 12/abr/2026
     </p>
+
+    <article class="conteudo">
+      <h2>Perguntas frequentes</h2>
+
+      <h3>O que é o Registro Módico dos Correios?</h3>
+      <p>
+        É um serviço adicional de registro dos Correios, usado em envios de impressos como
+        livros e revistas, que permite rastrear o objeto. Seu valor é somado ao preço do
+        Impresso Normal.
+      </p>
+
+      <h3>Qual é o peso máximo no Impresso Normal com Registro Módico?</h3>
+      <p>O limite é de 2 kg (2.000 g), considerando o peso do livro mais o da embalagem.</p>
+
+      <h3>Como é calculado o valor do frete?</h3>
+      <p>
+        Soma-se o peso do livro ao da embalagem, localiza-se a faixa de peso na tabela do
+        Impresso Normal e adiciona-se a taxa do Registro Módico (R$&nbsp;4,05).
+      </p>
+
+      <h3>O que devo considerar como peso da embalagem?</h3>
+      <p>
+        Pese o envelope ou a caixa vazios, junto com fitas e protetores. A calculadora usa
+        20 g por padrão, mas você pode ajustar o valor.
+      </p>
+
+      <p class="info-tabela">
+        Os valores são uma simulação baseada na tabela vigente. Confirme as condições
+        no site ou na agência dos Correios antes de postar.
+      </p>
+    </article>
   </main>
 
   <footer class="rodape">
